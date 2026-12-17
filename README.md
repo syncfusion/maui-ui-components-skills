@@ -152,6 +152,7 @@ skills/
 - [ListView](skills/syncfusion-maui-listview/SKILL.md)
 - [TreeView](skills/syncfusion-maui-treeview/SKILL.md)
 - [Kanban Board](skills/syncfusion-maui-kanban-board/SKILL.md)
+- [Gantt](skills/syncfusion-maui-gantt/SKILL.md)
 - [DataForm](skills/syncfusion-maui-dataform/SKILL.md)
 
 ### Scheduling and Calendars
